@@ -48,6 +48,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-ui);font
 .card{position:relative;z-index:1;width:calc(100% - 32px);max-width:400px;margin:-64px auto 0;background:var(--surface);border:1px solid var(--line);
   border-radius:18px;padding:24px 20px 20px;display:grid;gap:16px;box-shadow:0 12px 32px rgba(1,32,96,.16)}
 .card h2{margin:0;font-size:17px;font-weight:700}
+.tc{display:flex;justify-content:center;gap:6px;align-items:center;border:1.5px solid var(--accent);border-radius:12px;color:var(--accent);font:700 14.5px var(--f-ui);padding:12px;text-decoration:none}
+.tc:hover,.tc:focus-visible{background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .card h2 + p{margin:-10px 0 0;font-size:13px;color:var(--muted)}
 form{display:grid;gap:14px}
 label.f{display:grid;gap:6px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
@@ -90,6 +92,7 @@ label.f{display:grid;gap:6px;font-size:12px;font-weight:600;letter-spacing:.05em
       <div class="err" id="err" role="alert" hidden></div>
       <button class="go" id="go" type="submit">Mở dashboard</button>
     </form>
+    <a class="tc" href="hno-toan-canh/">Xem trang Toàn cảnh HNO+ tháng 12 <span aria-hidden="true">→</span></a>
   </section>
   <div class="foot"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg>Dữ liệu được mã hóa. Không chia sẻ link và mật khẩu ra ngoài.</div>
 </main>
